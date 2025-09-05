@@ -1,0 +1,23 @@
+<template id="user-chat-template">
+    <div class="flex flex-col h-full bg-white rounded-xl shadow-lg">
+        <div class="p-4 border-b font-bold text-lg">چت با پشتیبانی</div>
+        <div id="chat-messages" class="flex-1 p-3 overflow-y-auto custom-scrollbar">
+            <div class="flex justify-start mb-4">
+                <div class="bg-slate-200 p-3 rounded-t-2xl rounded-br-2xl">
+                    <p class="text-sm">سلام! من یک ربات هوشمند هستم. چطور میتونم کمکتون کنم؟</p>
+                </div>
+            </div>
+        </div>
+        <div class="p-2 flex items-center gap-2 border-t">
+            <button id="show-map-btn" class="bg-slate-200 text-slate-600 h-10 w-10 rounded-full">
+                <i class="fas fa-map-marker-alt"></i>
+            </button>
+            <input id="chat-input" type="text" placeholder="پیام خود را بنویسید..."
+                   class="flex-1 border-2 border-slate-200 rounded-full py-2 px-4">
+            <button id="send-message-btn"
+                    class="bg-indigo-500 text-white h-10 w-10 rounded-full hover:bg-indigo-600">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+</template>

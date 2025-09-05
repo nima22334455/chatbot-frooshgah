@@ -1,0 +1,14 @@
+<div id="auth-modal" class="fixed inset-0 bg-slate-900/80 flex items-center justify-center">
+    <div class="bg-white p-8 rounded-2xl w-full max-w-sm text-center">
+        <h2 class="text-2xl font-bold mb-2">خوش آمدید!</h2>
+        <p class="text-slate-500 mb-8">برای شروع، شماره موبایل خود را وارد کنید.</p>
+        <form id="auth-form">
+            <input id="phone-input" type="tel" placeholder="مثال: 09123456789"
+                   class="w-full border-2 border-slate-200 rounded-lg p-3 text-center">
+            <button type="submit"
+                    class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-lg mt-5">
+                ادامه
+            </button>
+        </form>
+    </div>
+</div>
